@@ -1,0 +1,42 @@
+minimumReleaseAgeExclude:
+  - pnpm@11.7.0
+  - pnpm@11.8.0
+  - body-parser@2.3.0
+  - ip-address@10.3.1
+  - ip-address@10.2.2
+  - ip-address@10.2.1
+  - pnpm@11.11.0
+  - qs@6.15.4
+  - qs@6.16.0
+  - nodemailer@9.0.1
+  - nodemailer@9.1.1
+  - nodemailer@9.1.0
+  - nodemailer@10.0.2
+  - ip-address@10.5.1
+  - ip-address@10.7.1
+  - nodemailer@10.0.6
+  - proxy-addr@2.0.8
+  - nodemailer@10.0.10
+  - ip-address@10.7.4
+  - zod@4.6.6
+  - body-parser@2.4.0
+  - nodemailer@10.1.4
+  - nodemailer@10.0.13
+  - qs@6.16.1
+  - mongoose@9.11.4
+  - mongoose@9.9.2
+  - nodemailer@10.6.3
+overrides:
+  nodemailer@<10.0.2: ^10.0.2
+  nodemailer@<9.1.0: ^9.1.0
+  nodemailer@<=10.0.5: ^10.0.6
+  nodemailer@<=9.0.0: ^9.0.1
+  nodemailer@<=9.1.0: ^9.1.1
+  nodemailer@>=3.0.0 <10.1.4: ^10.1.4
+  nodemailer@>=3.0.0 <=10.0.12: ^10.0.13
+  nodemailer@>=3.0.0 <=10.0.9: ^10.0.10
+  nodemailer@>=5.0.0 <10.0.2: ^10.0.2
+  nodemailer@>=6.9.16 <9.1.0: ^9.1.0
+  pnpm@>=11.0.0 <11.11.0: ^11.11.0
+  pnpm@>=11.0.0 <11.7.0: ^11.7.0
+  pnpm@>=11.0.0 <11.8.0: ^11.8.0
